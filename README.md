@@ -1,6 +1,12 @@
-# 🚬 tmux-slay
+<p align="center">
+  <img src=".github/logo-animated.svg" width="192" height="192" alt="tmux-slay logo: a pixel-art lit cigarette with drifting green smoke">
+</p>
 
-[![circus](https://build.brkn.lol/badge/tmux-slay.svg)](https://build.brkn.lol/badge/tmux-slay)
+<p align="center">
+  <a href="https://build.brkn.lol/badge/tmux-slay"><img src="https://build.brkn.lol/badge/tmux-slay.svg" alt="circus"></a>
+</p>
+
+<h1 align="center">tmux-slay</h1>
 
 This scripts allows running commands in the background, in a TMUX session.
 
